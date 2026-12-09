@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alex répond à tes appels le soir et la fin de semaine | Fyltr Media</title>
+<meta name="description" content="Alex, réceptionniste IA en français, répond aux appels de ton entreprise de chauffage, climatisation ou plomberie quand tu ne peux pas. 14 jours gratuits, sans carte de crédit.">
+<meta name="robots" content="noindex,nofollow"><!-- Page de campagne. Retirer cette ligne si on veut l'indexer. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{--cream:#ffffff;--gold:#e9e9e9;--ink:#000000;--ink2:#4a4a4a;--line:#dedede;--card:#ffffff;--red:#b3261e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Instrument Sans",system-ui,sans-serif;font-weight:400;background:var(--cream);color:var(--ink);line-height:1.55;font-size:16px;padding-bottom:76px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.serif{font-family:Unbounded,"Arial Black",sans-serif;font-style:normal;font-weight:400;letter-spacing:-.02em}
+mark{background:linear-gradient(transparent 55%,var(--gold) 55%);color:inherit;padding:0 .08em}
+.dark mark{background:none;color:#fff;text-decoration:underline;text-underline-offset:6px}
+h1,h2,h3{line-height:1.12}
+h2{font-size:clamp(1.9rem,6.5vw,2.8rem);margin-bottom:14px}
+h3{font-size:1.1rem;font-weight:600}
+section{padding:56px 0}
+.eyebrow{font-weight:600;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-bottom:14px}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:600;font-size:1.05rem;text-decoration:none;padding:16px 26px;border-radius:999px;border:2px solid var(--ink);box-shadow:none;cursor:pointer;font-family:inherit;text-align:center}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.btn.block{display:block;width:100%}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .btn{background:#fff;color:#000;border-color:#fff}
+.top{padding:16px 0;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:600;font-size:1.15rem;letter-spacing:-.01em;text-decoration:none}
+.logo b{background:#000;color:#fff;padding:0 .3em;border-radius:4px}
+.top a.tel-link{font-size:.85rem;font-weight:500;text-decoration:none;border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px}
+.hero{padding:40px 0 52px}
+.hero h1{font-size:clamp(2.35rem,10.4vw,4.4rem);margin-bottom:18px}
+.hero .sub{font-size:1.08rem;max-width:34em;margin-bottom:24px;color:var(--ink2)}
+.hero .sub strong{color:var(--ink)}
+.hero .cta-row{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.hero .fine{font-size:.85rem;color:var(--ink2)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pills span{font-size:.8rem;font-weight:500;border:1.5px solid var(--ink);border-radius:999px;padding:5px 12px;background:var(--card)}
+.problem p{font-size:1.15rem;margin-bottom:12px;max-width:34em}
+.problem .big{font-size:clamp(1.5rem,5.6vw,2.2rem);margin-top:18px;color:#bdbdbd}
+.steps{display:grid;gap:16px;margin-top:26px;counter-reset:s}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:22px 20px;position:relative}
+.step:before{counter-increment:s;content:counter(s);font-family:Unbounded,sans-serif;font-weight:500;font-size:2.4rem;background:var(--gold);width:54px;height:54px;border-radius:50%;display:grid;place-items:center;margin-bottom:12px;border:2px solid var(--ink)}
+.step p{color:var(--ink2);font-size:.97rem;margin-top:6px}
+.two{display:grid;gap:30px;align-items:start}
+.list{list-style:none;display:grid;gap:14px;margin-top:18px}
+.list li{display:grid;grid-template-columns:28px 1fr;gap:12px}
+.list li:before{content:"✓";font-weight:600;background:var(--gold);border:1.5px solid var(--ink);border-radius:50%;width:26px;height:26px;display:grid;place-items:center;font-size:.8rem;color:var(--ink);margin-top:2px}
+.list b{display:block}
+.list span{color:var(--ink2);font-size:.95rem}
+.phone{background:var(--ink);border-radius:30px;padding:16px 14px 20px;max-width:340px;margin:0 auto;box-shadow:0 10px 0 #d0d0d0}
+.phone .bar{color:#9a9a9a;font-size:.72rem;text-align:center;margin-bottom:10px}
+.bubble{background:#262626;color:var(--cream);border-radius:16px;padding:12px 14px;font-size:.88rem;line-height:1.45;margin-bottom:8px}
+.bubble small{color:#bdbdbd;display:block;font-weight:600;margin-bottom:3px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+.phone .ill{color:#9a9a9a;font-size:.72rem;text-align:center;margin-top:8px}
+.trial{background:var(--gold);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.trial .quote{font-size:clamp(1.55rem,6vw,2.5rem);margin:6px 0 18px;max-width:22em}
+.trial ul{list-style:none;display:grid;gap:8px;margin-bottom:22px}
+.trial li:before{content:"→ ";font-weight:600}
+.formbox{background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:24px 20px;box-shadow:0 6px 0 var(--ink);max-width:560px;margin:24px auto 0}
+.field{margin-bottom:16px}
+label.l{display:block;font-weight:600;font-size:.88rem;margin-bottom:5px}
+input[type=text],input[type=tel],select{width:100%;font:inherit;font-size:1rem;padding:13px 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);appearance:none;-webkit-appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 14px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:38px}
+input:focus,select:focus{outline:3px solid var(--gold);outline-offset:1px}
+.err{color:var(--red);font-size:.8rem;font-weight:500;min-height:0;margin-top:4px;display:none}
+.field.bad .err{display:block}.field.bad input,.field.bad select{border-color:var(--red)}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.consent{display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:.78rem;color:var(--ink2);line-height:1.5}
+.consent input{width:22px;height:22px;accent-color:#000000;margin-top:2px}
+.consent a{font-weight:500}
+.formmsg{display:none;margin-top:14px;font-size:.9rem;font-weight:500;color:var(--red)}
+.todo{background:#ffd9d6;color:#7a0f08;font-weight:600;padding:0 .3em;border-radius:4px;border:1px dashed var(--red)}
+details{border-bottom:1.5px solid var(--line);padding:16px 0}
+summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:1.4rem;line-height:1;font-weight:500}
+details[open] summary:after{content:"–"}
+details p{margin-top:10px;color:var(--ink2);font-size:.96rem;max-width:42em}
+.local{display:grid;gap:18px}
+.local p{font-size:1.05rem;max-width:36em}
+footer{padding:36px 0 30px;font-size:.78rem;color:var(--ink2);border-top:1px solid var(--line)}
+footer p{margin-bottom:6px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--cream);border-top:2px solid var(--ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transition:transform .2s}
+.sticky.hide{transform:translateY(110%)}
+.sticky .btn{padding:13px 20px;font-size:1rem}
+@media(min-width:760px){
+ body{padding-bottom:0}.sticky{display:none}
+ section{padding:84px 0}.hero{padding:70px 0 84px}
+ .hero .cta-row{flex-direction:row;align-items:center;gap:20px}
+ .steps{grid-template-columns:repeat(3,1fr)}
+ .two{grid-template-columns:1.1fr .9fr;gap:60px}
+ .formbox{padding:34px 32px}
+ .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+ .heroside{display:block!important}.hero .btn{white-space:nowrap}
+}
+.heroside{display:none}
+.callcard{background:var(--ink);color:var(--cream);border-radius:26px;padding:26px 22px;border:2px solid var(--ink);box-shadow:10px 10px 0 #d0d0d0}
+.callcard .rings{color:#bdbdbd;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:10px}
+.callcard .num{font-family:Unbounded,sans-serif;font-weight:500;font-size:1.9rem;line-height:1.1;margin-bottom:12px}
+.callcard .miss{color:#ff9d93;font-weight:600;font-size:.9rem;margin-bottom:14px}
+.callcard .arrow{color:#bdbdbd;font-weight:600;font-size:.9rem;margin-bottom:12px}
+.callcard p{font-size:.88rem;color:#cfcfcf}
+</style>
+
+<!-- ============================================================
+     EMPLACEMENT PIXEL META (désactivé par défaut, aucun traqueur)
+     Si Philippe active le Pixel : (1) coller le snippet ici,
+     (2) mettre à jour l'avis de confidentialité (Loi 25) et ajouter
+     un consentement aux témoins si requis, (3) déclencher l'événement
+     "Lead" dans onSuccess() plus bas, pas au chargement de la page.
+     <script> /* PIXEL META : À COLLER ICI */ </script>
+     ============================================================ -->
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="/"><b>Fyltr</b> Media</a>
+  <a class="tel-link" href="#essai">Essai gratuit</a>
+</div></header>
+
+<main id="top">
+
+<!-- 1. HOOK -->
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Chauffage · Climatisation · Plomberie · Rive-Sud de Montréal</p>
+    <h1 class="serif">Un appel manqué, c'est une job pour <mark>le compétiteur</mark>.</h1>
+    <p class="sub"><strong>Alex répond à tes appels en français</strong> le soir, la fin de semaine et quand tu es sur un chantier. Il prend les infos et la demande de rendez-vous, puis te texte le résumé tout de suite. <strong>14 jours gratuits, sans carte de crédit.</strong></p>
+    <div class="cta-row">
+      <a class="btn" href="#essai">Je veux mes 14 jours gratuits</a>
+      <span class="fine">Si ça ne te ramène pas de clients, on débranche.</span>
+    </div>
+    <div class="pills"><span>Réponse en français</span><span>Demandes de rendez-vous</span><span>Texto au propriétaire</span></div>
+  </div>
+  <aside class="heroside" aria-hidden="true">
+    <div class="callcard">
+      <div class="rings">Jeudi · 19 h 42</div>
+      <div class="num">Appel entrant…</div>
+      <div class="miss">Tu soupes. Tu ne réponds pas.</div>
+      <div class="arrow">↓ Ton renvoi d'appel s'active</div>
+      <p>« Bonjour, ici Alex. Comment je peux vous aider? »</p>
+    </div>
+  </aside>
+</div></section>
+
+<!-- 2. PROBLÈME -->
+<section class="dark problem"><div class="wrap">
+  <p class="eyebrow" style="color:#bdbdbd">Tu connais la scène</p>
+  <p>Tu es sur un toit. Sous un évier. Dans un sous-sol. Ou enfin à table, un jeudi soir.</p>
+  <p>Le téléphone sonne. Tu ne peux pas répondre.</p>
+  <p>Le client qui a une fuite ou pas de chauffage n'attend pas ton rappel. Il appelle le prochain sur la liste.</p>
+  <p class="big serif">Chaque appel sans réponse, c'est du travail qui part ailleurs.</p>
+  <!-- STAT À CONFIRMER : si on veut un chiffre ici (ex. part des appels qui tombent sur la boîte vocale chez nos propres essais), il doit venir de VRAIES données de Philippe, avec la source et la période. Ne rien inventer. -->
+</div></section>
+
+<!-- 3. COMMENT ÇA MARCHE -->
+<section id="comment"><div class="wrap">
+  <p class="eyebrow">Comment ça marche</p>
+  <h2 class="serif">Trois étapes. <mark>Tu gardes ton numéro.</mark></h2>
+  <div class="steps">
+    <div class="step"><h3>Tu demandes l'essai</h3><p>Un court formulaire, 1 minute. Tu reçois tout de suite un texto avec le numéro pour entendre Alex. Philippe, le fondateur, te rappelle lui-même d'ici 24 h.</p></div>
+    <div class="step"><h3>On branche ton renvoi d'appel</h3><p>On te guide pour activer le renvoi d'appel de ton téléphone actuel, le soir et la fin de semaine. Tu gardes ton numéro. Tu entends Alex répondre sur ton propre téléphone avant de décider quoi que ce soit.</p></div>
+    <div class="step"><h3>Alex répond, tu reçois le texto</h3><p>Alex prend l'appel, trie l'urgence du rendez-vous normal, note la demande et t'envoie un texto avec tout ce qu'il faut pour rappeler.</p></div>
+  </div>
+</div></section>
+
+<!-- 4. CE QUE FAIT ALEX -->
+<section style="background:#f5f5f5;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)"><div class="wrap two">
+  <div>
+    <p class="eyebrow">Ce que fait Alex</p>
+    <h2 class="serif">Le réceptionniste que <mark>tu n'as pas à payer pour attendre</mark> le téléphone.</h2>
+    <ul class="list">
+      <li><div><b>Répond en français québécois</b><span>Naturel, poli, sans jargon. Si l'appelant parle anglais, Alex passe à l'anglais.</span></div></li>
+      <li><div><b>Fait le tri : urgence ou rendez-vous</b><span>Fuite d'eau, pas de chauffage : l'appel est marqué URGENT dans ton texto pour que tu rappelles en premier. Le reste : Alex note la demande de rendez-vous.</span></div></li>
+      <li><div><b>Prend les infos qu'il faut</b><span>Nom, adresse, numéro de rappel et courte description du problème, confirmés à voix haute.</span></div></li>
+      <li><div><b>Te texte le résumé</b><span>Tu sais qui a appelé et pourquoi avant même de descendre du toit.</span></div></li>
+      <li><div><b>Reste à sa place</b><span>Alex ne donne ni prix ferme ni diagnostic. Il laisse ça à tes techniciens.</span></div></li>
+    </ul>
+  </div>
+  <div>
+    <div class="phone" role="img" aria-label="Exemple fictif d'un texto de résumé d'appel">
+      <div class="bar">Messages · Alex (Fyltr)</div>
+      <div class="bubble"><small>Nouvel appel · rendez-vous</small>Marc T. · 450-555-0123<br>Chauffe-eau qui coule au sous-sol.<br>Souhaite un rendez-vous demain matin.<br>Adresse confirmée.</div>
+      <div class="bubble"><small>Appel URGENT · rappelle en premier</small>Pas de chauffage, maison à 12 °C.<br>Julie L. · 514-555-0199</div>
+      <div class="ill">Exemple fictif, pour illustrer le format. Ce n'est pas un vrai client.</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 5. ESSAI SANS RISQUE + FORMULAIRE -->
+<section class="trial" id="essai"><div class="wrap">
+  <p class="eyebrow">L'essai sans risque</p>
+  <p class="quote serif">« On branche ton renvoi d'appel le soir et la fin de semaine. 14 jours gratuits. Si ça ne te ramène pas de clients, on débranche. »</p>
+  <ul>
+    <li><b>Aucune carte de crédit</b> pour l'essai.</li>
+    <li><b>Tu entends Alex</b> répondre sur ton propre téléphone avant de te décider.</li>
+    <li><b>Tu débranches quand tu veux</b> : on désactive le renvoi d'appel et c'est fini.</li>
+  </ul>
+  <p style="font-size:.95rem;max-width:40em"><b>Après l'essai :</b> à partir de 297 $/mois (plus taxes), 300 minutes d'appels incluses. Frais d'installation offerts aux 5 premières entreprises avec un engagement de 6 mois. Tu décides seulement après avoir vu les résultats.</p>
+
+  <div class="formbox">
+    <h2 class="serif" style="font-size:1.8rem">Demande ton essai gratuit</h2>
+    <p style="font-size:.92rem;color:var(--ink2);margin-bottom:20px">Tu reçois un texto tout de suite pour entendre Alex. Philippe te rappelle d'ici 24 h pour le brancher.</p>
+    <form id="lead" novalidate autocomplete="on">
+      <div class="field"><label class="l" for="nom">Ton nom</label><input type="text" id="nom" name="nom" autocomplete="name" required><div class="err">Entre ton nom.</div></div>
+      <div class="field"><label class="l" for="entreprise">Ton entreprise</label><input type="text" id="entreprise" name="entreprise" autocomplete="organization" required><div class="err">Entre le nom de ton entreprise.</div></div>
+      <div class="field"><label class="l" for="telephone">Téléphone (pour qu'on te rappelle)</label><input type="tel" id="telephone" name="telephone" inputmode="tel" autocomplete="tel" placeholder="450 555-0123" required><div class="err">Entre un numéro à 10 chiffres.</div></div>
+      <div class="field"><label class="l" for="ville">Ville</label><input type="text" id="ville" name="ville" autocomplete="address-level2" required><div class="err">Entre ta ville.</div></div>
+      <div class="field"><label class="l" for="appels">Appels manqués par semaine (environ)</label>
+        <select id="appels" name="appels_manques_semaine" required>
+          <option value="">Choisir…</option>
+          <option>0 à 2</option><option>3 à 5</option><option>6 à 10</option><option>Plus de 10</option><option>Je ne sais pas</option>
+        </select><div class="err">Choisis une option.</div></div>
+
+      <!-- Honeypot : invisible pour les humains. Un robot le remplit, on ignore l'envoi. -->
+      <div class="hp" aria-hidden="true"><label for="site_web">Ne pas remplir</label><input type="text" id="site_web" name="site_web" tabindex="-1" autocomplete="off"></div>
+
+      <div class="field">
+        <label class="consent" for="consent">
+          <input type="checkbox" id="consent" name="consentement_casl" value="oui">
+          <span id="consent-text">J'accepte que <strong>Fyltr Media</strong> (Saint-Rémi, Québec, C.P. 3175, Saint-Rémi (Québec) J0L 2L0, info@fyltrmedia.com) me contacte par téléphone, texto et courriel au sujet de cet essai gratuit. Je peux retirer mon consentement en tout temps : répondre STOP à un texto, cliquer sur le lien de désabonnement d'un courriel, ou écrire à Fyltr Media. Voir l'<a href="confidentialite.html" id="privacy-link">avis de confidentialité</a>. Les appels à Alex sont enregistrés et transcrits pour produire ton résumé.</span>
+        </label>
+        <div class="err" id="consent-err">Coche la case pour qu'on puisse te rappeler.</div>
+      </div>
+      <button class="btn block" type="submit" id="submit">Je veux mon essai gratuit de 14 jours</button>
+      <p class="formmsg" id="formmsg" role="alert"></p>
+    </form>
+  </div>
+</div></section>
+
+<!-- 6. FAQ -->
+<section id="faq"><div class="wrap" style="max-width:780px">
+  <p class="eyebrow">Questions</p>
+  <h2 class="serif">Les vraies questions, <mark>les vraies réponses</mark>.</h2>
+  <details><summary>Est-ce que ça sonne comme un robot?</summary><p>Alex parle un français québécois naturel, pose une question à la fois et s'arrête quand on l'interrompt. Mais on ne cache rien : si un appelant demande s'il parle à un robot, Alex répond honnêtement qu'il est un assistant virtuel, et il continue d'aider. Le mieux, c'est de l'entendre : pendant l'essai, tu l'écoutes répondre sur ton propre téléphone.</p></details>
+  <details><summary>Et si un client veut parler à un humain?</summary><p>Alex prend son nom, son numéro et sa demande, et te les texte tout de suite pour que tu le rappelles toi-même. Les urgences (pas de chauffage, fuite d'eau) sont marquées URGENT dans le texto.</p></details>
+  <details><summary>Qu'est-ce qui arrive avec les données et la Loi 25?</summary><p>Au début de chaque appel, Alex annonce que l'appel est enregistré pour la qualité du service. Si la personne refuse, Alex prend seulement son nom et son numéro pour que tu la rappelles. On ne garde que ce qui sert à te rappeler et à faire fonctionner le service. Certains de nos fournisseurs sont à l'extérieur du Québec (téléphonie et voix aux États-Unis, serveur d'automatisation en Finlande) : tous les détails sont dans l'<a href="confidentialite.html">avis de confidentialité</a>.</p></details>
+  <details><summary>Comment j'annule?</summary><p>Pendant l'essai, tu désactives le renvoi d'appel sur ton téléphone (on te montre comment) ou tu nous le dis, et on débranche. Pas de carte de crédit demandée, donc rien à annuler côté paiement. Après l'essai, si tu continues, les conditions sont écrites noir sur blanc avant que tu signes quoi que ce soit.</p></details>
+  <details><summary>Est-ce que ça marche pour mon type d'entreprise?</summary><p>Alex est conçu pour le chauffage, la climatisation et la plomberie. Si tu es dans un autre métier de la construction ou de la rénovation, dis-le à Philippe au téléphone : il te dira franchement si ça fait du sens.</p></details>
+</div></section>
+
+<!-- 7. CONFIANCE LOCALE -->
+<section class="dark"><div class="wrap local">
+  <p class="eyebrow" style="color:#bdbdbd">Local, en français, en personne</p>
+  <h2 class="serif" style="color:var(--cream)">Fyltr Media, c'est <mark>Philippe</mark>, de Saint-Rémi.</h2>
+  <p>Une petite entreprise de la Rive-Sud qui construit ça en français d'abord, pour les métiers d'ici.</p>
+  <p>C'est Philippe qui te rappelle, qui branche ton renvoi d'appel avec toi et qui répond quand ça ne fait pas ton affaire.</p>
+  <!-- PHOTO / VIDÉO DE PHILIPPE : À AJOUTER (assets/philippe.jpg ou une courte vidéo de lui). Ne pas utiliser de photo de banque d'images faisant passer quelqu'un pour un client. -->
+  <p><a class="btn" href="#essai">Parler à Philippe</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <p><strong>Fyltr Media</strong> · Saint-Rémi, Québec · C.P. 3175, Saint-Rémi (Québec) J0L 2L0</p>
+  <p>info@fyltrmedia.com · <a href="confidentialite.html" id="privacy-link2">Avis de confidentialité</a> · <a href="/">fyltrmedia.com</a></p>
+  <p>Pour te désabonner de nos messages, réponds STOP à un texto ou utilise le lien dans nos courriels.</p>
+</div></footer>
+
+<div class="sticky" id="sticky"><a class="btn block" href="#essai">14 jours gratuits, sans carte</a></div>
+
+<script>
+/* ============ CONFIG (tout ce que Philippe doit remplir est ici) ============ */
+var CONFIG = {
+  // URL qui reçoit le formulaire (JSON, POST). Ex. un webhook n8n.
+  // Peut être remplacée par N'IMPORTE QUEL backend de formulaires (n8n, Make-like, Formspree, un script maison, etc.).
+  // Laisser vide = rien n'est envoyé, et le formulaire affiche une erreur (sauf en mode démo : ajouter ?demo=1 à l'URL).
+  FORM_ACTION: "https://n8n.fyltrmedia.com/webhook/essai-lead",
+  // Lien Cal.com utilisé par merci.html (voir CAL_URL dans merci.html aussi).
+  CAL_URL: "",
+  // Avis de confidentialité (page à rédiger, Loi 25).
+  PRIVACY_URL: "confidentialite.html",
+  // Page de remerciement
+  THANKS_URL: "merci.html"
+};
+/* ============================================================================ */
+
+(function(){
+  var form = document.getElementById("lead");
+  var msg = document.getElementById("formmsg");
+  var demo = /[?&]demo=1/.test(location.search);
+
+  ["privacy-link","privacy-link2"].forEach(function(id){
+    var a = document.getElementById(id);
+    if(a && CONFIG.PRIVACY_URL){ a.href = CONFIG.PRIVACY_URL; }
+  });
+
+  function setBad(el, bad){ el.closest(".field").classList.toggle("bad", bad); }
+  function validate(){
+    var ok = true;
+    var nom = form.nom.value.trim(); var ent = form.entreprise.value.trim(); var ville = form.ville.value.trim();
+    var digits = form.telephone.value.replace(/\D/g,"");
+    if(digits.length === 11 && digits.charAt(0) === "1"){ digits = digits.slice(1); }
+    var checks = [
+      [form.nom, nom.length < 2], [form.entreprise, ent.length < 2], [form.ville, ville.length < 2],
+      [form.telephone, digits.length !== 10], [form.appels_manques_semaine, !form.appels_manques_semaine.value],
+      [form.consentement_casl, !form.consentement_casl.checked]
+    ];
+    checks.forEach(function(c){ setBad(c[0], c[1]); if(c[1]) ok = false; });
+    if(!ok){ var first = form.querySelector(".field.bad input, .field.bad select"); if(first) first.focus(); }
+    return ok;
+  }
+  form.addEventListener("input", function(e){ if(e.target.closest(".field")) setBad(e.target, false); });
+  form.addEventListener("change", function(e){ if(e.target.closest(".field")) setBad(e.target, false); });
+
+  function onSuccess(){
+    // PIXEL META : si activé, déclencher ici  fbq('track','Lead');
+    location.href = CONFIG.THANKS_URL;
+  }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    msg.style.display = "none";
+    if(!validate()) return;
+    // Honeypot : un robot l'a rempli. On fait semblant que tout va bien, sans rien envoyer.
+    if(form.site_web.value){ onSuccess(); return; }
+
+    var qs = new URLSearchParams(location.search);
+    var payload = {
+      nom: form.nom.value.trim(),
+      entreprise: form.entreprise.value.trim(),
+      telephone: form.telephone.value.trim(),
+      ville: form.ville.value.trim(),
+      appels_manques_semaine: form.appels_manques_semaine.value,
+      consentement_casl: true,
+      consentement_texte: document.getElementById("consent-text").textContent.replace(/\s+/g," ").trim(),
+      consentement_horodatage: new Date().toISOString(),
+      page: location.origin + location.pathname,
+      utm_source: qs.get("utm_source") || "", utm_medium: qs.get("utm_medium") || "",
+      utm_campaign: qs.get("utm_campaign") || "", utm_content: qs.get("utm_content") || ""
+    };
+
+    if(!CONFIG.FORM_ACTION){
+      console.warn("FORM_ACTION est vide : rien n'est envoyé.", payload);
+      if(demo){ onSuccess(); return; }
+      msg.textContent = "Formulaire pas encore branché : rien n'a été envoyé. (Ajouter ?demo=1 à l'adresse pour tester la suite.)";
+      msg.style.display = "block"; return;
+    }
+    var btn = document.getElementById("submit"); btn.disabled = true; btn.textContent = "Envoi…";
+    fetch(CONFIG.FORM_ACTION, { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(payload) })
+      .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); onSuccess(); })
+      .catch(function(){
+        btn.disabled = false; btn.textContent = "Je veux mon essai gratuit de 14 jours";
+        msg.textContent = "Oups, l'envoi n'a pas passé. Réessaie dans un instant.";
+        msg.style.display = "block";
+      });
+  });
+
+  // Barre collante mobile : cachée quand le formulaire est visible
+  var sticky = document.getElementById("sticky"), target = document.getElementById("essai");
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(en){ sticky.classList.toggle("hide", en[0].isIntersecting); }, {threshold:.15}).observe(target);
+  }
+})();
+</script>
+</body>
+</html>
