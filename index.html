@@ -28,7 +28,7 @@
   nav.solid{background:rgba(0,0,0,.86);backdrop-filter:blur(10px)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
   .logo{font-family:var(--display);font-weight:500;font-size:17px;letter-spacing:.02em;text-decoration:none}
-  .logo span{color:var(--gray);font-weight:300}
+  .logo .fm-word span{color:var(--gray);font-weight:300}
   .nav-r{display:flex;gap:28px;align-items:center;font-size:15px}
   .nav-r a{text-decoration:none;color:var(--mist)}
   .nav-r a:hover{color:var(--white)}
@@ -143,12 +143,13 @@
   html[lang="en"] [data-fr]{display:none}
   html[lang="en"] [data-en]{display:revert}
 </style>
+<link rel="stylesheet" href="/assets/fyltr-mark.css">
 </head>
 <body>
 
 <nav id="nav">
   <div class="wrap">
-    <a class="logo" href="#top">Fyltr <span>Media</span></a>
+    <a class="logo fm" href="#top" aria-label="Fyltr Media"><span class="fm-stage" aria-hidden="true"><span class="fm-tilt"><span class="fm-depth"></span><img src="/assets/fyltr-mark-192.webp" alt="" width="138" height="192"><span class="fm-sheen"></span></span></span><span class="fm-word">Fyltr <span>Media</span></span></a>
     <div class="nav-r">
       <a href="#fonctionnement"><span data-fr>Fonctionnement</span><span data-en>How it works</span></a>
       <a href="#offres"><span data-fr>Offres</span><span data-en>Services</span></a>
@@ -469,5 +470,6 @@
   }
 })();
 </script>
+<script src="/assets/fyltr-mark.js" defer></script>
 </body>
 </html>
