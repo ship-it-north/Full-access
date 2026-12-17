@@ -36,6 +36,10 @@ section{padding:56px 0}
 .top a.tel-link{font-size:.85rem;font-weight:500;text-decoration:none;border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px}
 .hero{padding:40px 0 52px}
 .hero h1{font-size:clamp(2.35rem,10.4vw,4.4rem);margin-bottom:18px}
+.callnow{margin-bottom:24px}
+.callnow .btn{display:block;width:100%;font-size:clamp(.95rem,4.3vw,1.1rem);padding:17px 6px}
+.callnow .btn span{white-space:nowrap}
+.callnow p{font-size:.85rem;color:var(--ink2);margin-top:8px}
 .hero .sub{font-size:1.08rem;max-width:34em;margin-bottom:24px;color:var(--ink2)}
 .hero .sub strong{color:var(--ink)}
 .hero .cta-row{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
@@ -98,6 +102,7 @@ footer p{margin-bottom:6px}
  .two{grid-template-columns:1.1fr .9fr;gap:60px}
  .formbox{padding:34px 32px}
  .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+ .callnow .btn{display:inline-block;width:auto;padding:18px 30px}
  .heroside{display:block!important}.hero .btn{white-space:nowrap}
 }
 .heroside{display:none}
@@ -133,6 +138,10 @@ footer p{margin-bottom:6px}
   <div>
     <p class="eyebrow">Chauffage · Climatisation · Plomberie · Rive-Sud de Montréal</p>
     <h1 class="serif">Un appel manqué, c'est une job pour <mark>le compétiteur</mark>.</h1>
+    <div class="callnow">
+      <a class="btn" href="tel:+14389004469">Appelle Alex maintenant · <span>438 900-4469</span></a>
+      <p>Un vrai appel, en direct. 14 jours gratuits, aucune carte de crédit. L'appel est enregistré.</p>
+    </div>
     <p class="sub"><strong>Alex répond à tes appels en français</strong> le soir, la fin de semaine et quand tu es sur un chantier. Il prend les infos et la demande de rendez-vous, puis te texte le résumé tout de suite. <strong>14 jours gratuits, sans carte de crédit.</strong></p>
     <div class="cta-row">
       <a class="btn" href="#essai">Je veux mes 14 jours gratuits</a>
@@ -213,12 +222,6 @@ footer p{margin-bottom:6px}
       <div class="field"><label class="l" for="nom">Ton nom</label><input type="text" id="nom" name="nom" autocomplete="name" required><div class="err">Entre ton nom.</div></div>
       <div class="field"><label class="l" for="entreprise">Ton entreprise</label><input type="text" id="entreprise" name="entreprise" autocomplete="organization" required><div class="err">Entre le nom de ton entreprise.</div></div>
       <div class="field"><label class="l" for="telephone">Téléphone (pour qu'on te rappelle)</label><input type="tel" id="telephone" name="telephone" inputmode="tel" autocomplete="tel" placeholder="450 555-0123" required><div class="err">Entre un numéro à 10 chiffres.</div></div>
-      <div class="field"><label class="l" for="ville">Ville</label><input type="text" id="ville" name="ville" autocomplete="address-level2" required><div class="err">Entre ta ville.</div></div>
-      <div class="field"><label class="l" for="appels">Appels manqués par semaine (environ)</label>
-        <select id="appels" name="appels_manques_semaine" required>
-          <option value="">Choisir…</option>
-          <option>0 à 2</option><option>3 à 5</option><option>6 à 10</option><option>Plus de 10</option><option>Je ne sais pas</option>
-        </select><div class="err">Choisis une option.</div></div>
 
       <!-- Honeypot : invisible pour les humains. Un robot le remplit, on ignore l'envoi. -->
       <div class="hp" aria-hidden="true"><label for="site_web">Ne pas remplir</label><input type="text" id="site_web" name="site_web" tabindex="-1" autocomplete="off"></div>
@@ -296,12 +299,12 @@ var CONFIG = {
   function setBad(el, bad){ el.closest(".field").classList.toggle("bad", bad); }
   function validate(){
     var ok = true;
-    var nom = form.nom.value.trim(); var ent = form.entreprise.value.trim(); var ville = form.ville.value.trim();
+    var nom = form.nom.value.trim(); var ent = form.entreprise.value.trim();
     var digits = form.telephone.value.replace(/\D/g,"");
     if(digits.length === 11 && digits.charAt(0) === "1"){ digits = digits.slice(1); }
     var checks = [
-      [form.nom, nom.length < 2], [form.entreprise, ent.length < 2], [form.ville, ville.length < 2],
-      [form.telephone, digits.length !== 10], [form.appels_manques_semaine, !form.appels_manques_semaine.value],
+      [form.nom, nom.length < 2], [form.entreprise, ent.length < 2],
+      [form.telephone, digits.length !== 10],
       [form.consentement_casl, !form.consentement_casl.checked]
     ];
     checks.forEach(function(c){ setBad(c[0], c[1]); if(c[1]) ok = false; });
@@ -328,8 +331,9 @@ var CONFIG = {
       nom: form.nom.value.trim(),
       entreprise: form.entreprise.value.trim(),
       telephone: form.telephone.value.trim(),
-      ville: form.ville.value.trim(),
-      appels_manques_semaine: form.appels_manques_semaine.value,
+      // Champs retirés du formulaire : envoyés vides pour garder le même format côté n8n.
+      ville: "",
+      appels_manques_semaine: "",
       consentement_casl: true,
       consentement_texte: document.getElementById("consent-text").textContent.replace(/\s+/g," ").trim(),
       consentement_horodatage: new Date().toISOString(),
