@@ -325,9 +325,9 @@ var CONFIG = {
   form.addEventListener("input", function(e){ if(e.target.closest(".field")) setBad(e.target, false); });
   form.addEventListener("change", function(e){ if(e.target.closest(".field")) setBad(e.target, false); });
 
-  function onSuccess(){
+  function onSuccess(skipLead){
     // Lead seulement après une soumission réussie, et seulement si le pixel est accepté.
-    if (window.fyltrPixelOn && window.fbq) {
+    if (!skipLead && window.fyltrPixelOn && window.fbq) {
       try { fbq('track','Lead'); } catch(e) {}
       setTimeout(function(){ location.href = CONFIG.THANKS_URL; }, 500);
     } else {
@@ -340,7 +340,7 @@ var CONFIG = {
     msg.style.display = "none";
     if(!validate()) return;
     // Honeypot : un robot l'a rempli. On fait semblant que tout va bien, sans rien envoyer.
-    if(form.site_web.value){ onSuccess(); return; }
+    if(form.site_web.value){ onSuccess(true); return; }
 
     var qs = new URLSearchParams(location.search);
     var payload = {
@@ -360,7 +360,7 @@ var CONFIG = {
 
     if(!CONFIG.FORM_ACTION){
       console.warn("FORM_ACTION est vide : rien n'est envoyé.", payload);
-      if(demo){ onSuccess(); return; }
+      if(demo){ onSuccess(true); return; }
       msg.textContent = "Formulaire pas encore branché : rien n'a été envoyé. (Ajouter ?demo=1 à l'adresse pour tester la suite.)";
       msg.style.display = "block"; return;
     }
